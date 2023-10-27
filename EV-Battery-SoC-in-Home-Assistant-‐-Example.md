@@ -22,7 +22,9 @@ In some cases where we are uncertain about the specific PID required to request 
 3. Using "Car Scanner" connect to WiCAN
 4. Click on "All Sensors", then Click on Battery SoC.(Car scanner will continuously request Battery SoC)
 5. In MQTT explorer, you will find a topic  `wican/xxxxxxxxxxxx/elm327` (xxxxxxxxxxxx is the device id), the data will look like this:
+
 `{"bus":"0","type":"tx","ts":21767,"frame":[{"id":1931,"dlc":8,"rtr":false,"extd":false,"data":[3,34,3,8,170,170,170,170]}]}`
+
 `{"bus":"0","type":"rx","ts":21782,"frame":[{"id":1995,"dlc":8,"rtr":false,"extd":false,"data":[5,98,3,8,2,69,204,204]}]}`
 
 # Setup CAN to JSON interrupter
